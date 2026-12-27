@@ -1,8 +1,5 @@
-# Audit Template
+# Pointer, consolidated Dec 27, 2026
 
-By Amy Pierce Bui (Tokyo), behavioral data architect. Not founder label.
-Repo: Ai_Human_Relations_Datasets. One job: Longitudinal AI-human interaction datasets, privacy scoped.
-Front door: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer
-Human authority is final authority. Draft and sandbox evidence only, not certification, not live enforcement.
+This file was a duplicated copy of the shared proof bundle. Canonical version lives at front door: https://github.com/Hollow-house-institute/Governance_Infrastructure_Layer/tree/main/proof-dec26/AUDIT_TEMPLATE.md
 
-Fields: repo, date, auditor, scope, responsible authority, enforcement mechanism, evidence artifact, verification procedure, failure response, result pass fail unknown. Worked example illustrative: agent may pay supplier up to $500, test $750, split payment bypass, delegation growth, missing approval, stop queued action, witness tamper, independent reconstruction.
+One Dec 25, 2026 sandbox run, not separate audits per repo. Live status NIST, DOI, checker is kept only at front door STATUS. Sandbox only, not certification. Human authority final.
